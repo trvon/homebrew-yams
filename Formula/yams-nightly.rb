@@ -1,15 +1,15 @@
 class YamsNightly < Formula
   desc "Yet Another Memory System - High-performance content-addressed storage (Nightly)"
   homepage "https://github.com/trvon/yams"
-  version "nightly-20261123-bd1770fd"
+  version "nightly-20261206-058a3c79"
   license "GPL-3.0-or-later"
 
   if Hardware::CPU.arm?
-    url "https://github.com/trvon/yams/releases/download/experimental-nightly-20261123-bd1770fd523d966aac891c2f5233f1aca2cbcb42/yams-nightly-20261123-bd1770fd-macos-arm64.zip"
-    sha256 "e7f7f933ebebcfd1c02e22e0c97d9dabb6252a53ae0b27e87bb2f00bce698092"
+    url "https://github.com/trvon/yams/releases/download/experimental-nightly-20261206-058a3c79447c4ab667459704353e8783810b30aa/yams-nightly-20261206-058a3c79-macos-arm64.zip"
+    sha256 "e58998defc4b569095fcd0b245a04aed450b11bf289c1033a8443e63981b2904"
   else
-    url "https://github.com/trvon/yams/releases/download/experimental-nightly-20261123-bd1770fd523d966aac891c2f5233f1aca2cbcb42/yams-nightly-20261123-bd1770fd-macos-x86_64.zip"
-    sha256 "14ac971b23cd59d5741977143e7fdd20ad335c825cd265d492171fca7e712bc0"
+    url "https://github.com/trvon/yams/releases/download/experimental-nightly-20261206-058a3c79447c4ab667459704353e8783810b30aa/yams-nightly-20261206-058a3c79-macos-x86_64.zip"
+    sha256 "6c021db8b6a5734ca462083eab8593ee6cb77e028390047cc4fee6ae0443c0fa"
   end
 
   conflicts_with "yams", because: "both install the same binaries"
