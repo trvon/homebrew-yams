@@ -1,15 +1,15 @@
 class Yams < Formula
   desc "Yet Another Memory System - High-performance content-addressed storage"
   homepage "https://github.com/trvon/yams"
-  version "0.26.1"
+  version "0.26.2"
   license "GPL-3.0-or-later"
 
   if Hardware::CPU.arm?
-    url "https://github.com/trvon/yams/releases/download/v#{version}/yams-0.26.1-macos-arm64.zip"
-    sha256 "a0f9d6035c3e43c9554d47f935b63a87546547553ef041769bc393809ff8c323"
+    url "https://github.com/trvon/yams/releases/download/v#{version}/yams-0.26.2-macos-arm64.zip"
+    sha256 "5fa3cd3362c350da46a26b2e525fcd622d27de8e02e022967afb20066d681f29"
   else
-    url "https://github.com/trvon/yams/releases/download/v#{version}/yams-0.26.1-macos-x86_64.zip"
-    sha256 "f8e5858a1d0f8fc56c5eb7e620f7c8b7c3b087d265d6d2a5c887df313b4a4b6e"
+    url "https://github.com/trvon/yams/releases/download/v#{version}/yams-0.26.2-macos-x86_64.zip"
+    sha256 "af3fe3009d37ea0e5ab4b14a91c16cba507227424876e1d135d1a31c6e253ac6"
   end
 
   depends_on "onnxruntime"
